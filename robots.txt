@@ -19,6 +19,7 @@ Sitemap: https://casoon.github.io/broom/sitemap.xml
 Sitemap: https://casoon.github.io/canon/sitemap.xml
 Sitemap: https://casoon.github.io/castwright/sitemap.xml
 Sitemap: https://casoon.github.io/chartlet/sitemap.xml
+Sitemap: https://casoon.github.io/databee/sitemap.xml
 Sitemap: https://casoon.github.io/fragment-renderer/sitemap.xml
 Sitemap: https://casoon.github.io/go-tutorial/sitemap.xml
 Sitemap: https://casoon.github.io/helpdesk/sitemap.xml

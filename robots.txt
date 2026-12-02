@@ -3,6 +3,7 @@ Allow: /
 
 Sitemap: https://casoon.github.io/agentmeter/sitemap.xml
 Sitemap: https://casoon.github.io/ai-agent-config/sitemap.xml
+Sitemap: https://casoon.github.io/app-quality-kit/sitemap.xml
 Sitemap: https://casoon.github.io/astro-post-audit/sitemap.xml
 Sitemap: https://casoon.github.io/astro-site-files/sitemap.xml
 Sitemap: https://casoon.github.io/astro-speed-measure/sitemap.xml

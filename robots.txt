@@ -54,3 +54,4 @@ Sitemap: https://casoon.github.io/typedlm/sitemap.xml
 Sitemap: https://casoon.github.io/typst-business-templates/sitemap.xml
 Sitemap: https://casoon.github.io/typstgen/sitemap.xml
 Sitemap: https://casoon.github.io/unifier/sitemap.xml
+Sitemap: https://casoon.github.io/zed-godot-enhanced/sitemap.xml

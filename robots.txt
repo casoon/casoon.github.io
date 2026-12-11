@@ -8,6 +8,7 @@ Sitemap: https://casoon.github.io/astro-post-audit/sitemap.xml
 Sitemap: https://casoon.github.io/astro-site-files/sitemap.xml
 Sitemap: https://casoon.github.io/astro-speed-measure/sitemap.xml
 Sitemap: https://casoon.github.io/astro-structured-data/sitemap.xml
+Sitemap: https://casoon.github.io/astro-v7-template/sitemap.xml
 Sitemap: https://casoon.github.io/astro-webvitals/sitemap.xml
 Sitemap: https://casoon.github.io/auditmysite/sitemap.xml
 Sitemap: https://casoon.github.io/auditmyvisitors/sitemap.xml
